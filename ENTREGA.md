@@ -50,6 +50,18 @@ eval(await (await fetch("ferramentas/teste-produto.js")).text())
 Os dois passaram sem problema em 1920, 1440, 1180, 900 e 390 px de largura.
 
 ## 5. Publicar de graça
+**No ar desde 02/12/2026:** https://cacaushow-conceito.vercel.app (projeto `cacaushow-conceito` na Vercel). Código em https://github.com/GustavoFernandesS/cacaushow-conceito (privado, sem `.claude`, `referencias/` nem as imagens brutas).
+
+Para atualizar o site no ar depois de mudar algo:
+```
+python ferramentas/publicar.py --url https://cacaushow-conceito.vercel.app
+cd publicar
+vercel deploy --prod --yes
+```
+A pasta `publicar/.vercel` guarda o vínculo com o projeto e o script não apaga. Se o `vercel link` criar um `.env.local` lá dentro, apague antes do deploy.
+
+O resto desta seção explica as opções gerais.
+
 Primeiro gere a pasta só com o que vai para o ar:
 ```
 python ferramentas/publicar.py
