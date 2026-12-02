@@ -1,0 +1,18 @@
+# configurações locais do Claude: nunca vão para o git
+.claude/
+
+# pasta gerada por ferramentas/publicar.py (é o que vai para a Vercel)
+publicar/
+.vercel/
+
+# arquivos brutos e de trabalho das imagens (só neste computador)
+assets/_entrada/
+assets/_originais/
+assets/_separados/
+
+# fotos oficiais da marca, usadas só como referência local
+referencias/
+
+__pycache__/
+*.pyc
+Thumbs.db
