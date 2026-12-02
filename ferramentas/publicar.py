@@ -24,9 +24,12 @@ ap = argparse.ArgumentParser()
 ap.add_argument('--url', help='endereço final do site, ex.: https://cacaushow-conceito.vercel.app')
 args = ap.parse_args()
 
-if OUT.exists():
-    shutil.rmtree(OUT)
-OUT.mkdir()
+# limpa o conteúdo, mas mantém a pasta (pode estar aberta num terminal) e o .vercel (projeto ligado)
+OUT.mkdir(exist_ok=True)
+for p in OUT.iterdir():
+    if p.name == '.vercel':
+        continue
+    shutil.rmtree(p) if p.is_dir() else p.unlink()
 
 shutil.copy2(ROOT / 'index.html', OUT / 'index.html')
 for d in ('css', 'js'):
