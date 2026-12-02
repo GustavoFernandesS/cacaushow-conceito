@@ -50,7 +50,7 @@ eval(await (await fetch("ferramentas/teste-produto.js")).text())
 Os dois passaram sem problema em 1920, 1440, 1180, 900 e 390 px de largura.
 
 ## 5. Publicar de graça
-**No ar desde 02/12/2026:** https://cacaushow-conceito.vercel.app (projeto `cacaushow-conceito` na Vercel). Código em https://github.com/GustavoFernandesS/cacaushow-conceito (privado, sem `.claude`, `referencias/` nem as imagens brutas).
+**No ar desde 02/12/2026:** https://cacaushow-conceito.vercel.app (projeto `cacaushow-conceito` na Vercel). Código em https://github.com/GustavoFernandesS/cacaushow-conceito (público, sem `.claude`, `referencias/` nem as imagens brutas).
 
 Para atualizar o site no ar depois de mudar algo:
 ```
